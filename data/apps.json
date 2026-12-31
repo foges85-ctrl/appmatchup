@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-10-17",
+  "fetched_at": "2026-12-29",
   "apps": {
     "fing": {
       "display_name": "Fing",
@@ -9,11 +9,11 @@
       "auto": {
         "developer": "Fing Limited",
         "rating": 4.65,
-        "rating_count": 116472,
-        "version": "12.13.4",
-        "version_updated": "2026-09-11",
+        "rating_count": 117255,
+        "version": "12.13.7",
+        "version_updated": "2026-12-17",
         "released": "2011-04-19",
-        "size_mb": 235.8,
+        "size_mb": 260.1,
         "min_ios": "16.4",
         "ipad": true
       }
@@ -26,11 +26,11 @@
       "auto": {
         "developer": "Ubiquiti Inc.",
         "rating": 4.8,
-        "rating_count": 40742,
-        "version": "1.37.1",
-        "version_updated": "2026-07-28",
+        "rating_count": 42570,
+        "version": "1.38.0",
+        "version_updated": "2026-12-03",
         "released": "2018-08-04",
-        "size_mb": 198.4,
+        "size_mb": 205.0,
         "min_ios": "18.0",
         "ipad": true
       }
@@ -42,12 +42,12 @@
       "price_display": "$3.99 one-time",
       "auto": {
         "developer": "Jiri Techet",
-        "rating": 4.78,
-        "rating_count": 9197,
-        "version": "9.2",
-        "version_updated": "2026-09-13",
+        "rating": 4.79,
+        "rating_count": 9325,
+        "version": "9.3",
+        "version_updated": "2026-12-07",
         "released": "2012-09-18",
-        "size_mb": 13.2,
+        "size_mb": 13.5,
         "min_ios": "18.0",
         "ipad": true
       }
@@ -60,12 +60,12 @@
       "auto": {
         "developer": "BananaGlue GmbH",
         "rating": 4.7,
-        "rating_count": 742,
-        "version": "4.1.2",
-        "version_updated": "2026-08-12",
+        "rating_count": 745,
+        "version": "4.2.1",
+        "version_updated": "2026-12-28",
         "released": "2009-04-10",
-        "size_mb": 75.7,
-        "min_ios": "15.0",
+        "size_mb": 72.5,
+        "min_ios": "17.0",
         "ipad": false
       }
     },
@@ -78,11 +78,11 @@
       "auto": {
         "developer": "MATIA LABS, INC.",
         "rating": 4.64,
-        "rating_count": 891,
-        "version": "6.41",
-        "version_updated": "2026-10-04",
+        "rating_count": 901,
+        "version": "6.5.1",
+        "version_updated": "2026-12-16",
         "released": "2022-10-21",
-        "size_mb": 34.5,
+        "size_mb": 40.4,
         "min_ios": "26",
         "ipad": true
       }
@@ -95,12 +95,12 @@
       "auto": {
         "developer": "BananaGlue GmbH",
         "rating": 4.54,
-        "rating_count": 2556,
-        "version": "4.1.2",
-        "version_updated": "2026-08-12",
+        "rating_count": 2575,
+        "version": "4.2.1",
+        "version_updated": "2026-12-28",
         "released": "2010-01-07",
-        "size_mb": 75.8,
-        "min_ios": "15.0",
+        "size_mb": 72.7,
+        "min_ios": "17.0",
         "ipad": false
       }
     },
@@ -113,10 +113,10 @@
         "developer": "Fogarty Holdings LLC",
         "rating": 5,
         "rating_count": 3,
-        "version": "1.12.0",
-        "version_updated": "2026-10-06",
+        "version": "1.14.0",
+        "version_updated": "2026-12-06",
         "released": "2026-04-24",
-        "size_mb": 14.2,
+        "size_mb": 15.1,
         "min_ios": "17.0",
         "ipad": true
       }
@@ -129,11 +129,11 @@
       "auto": {
         "developer": "Quizlet Inc",
         "rating": 4.78,
-        "rating_count": 1132514,
-        "version": "10.56",
-        "version_updated": "2026-10-13",
+        "rating_count": 1156337,
+        "version": "10.65",
+        "version_updated": "2026-12-14",
         "released": "2012-08-09",
-        "size_mb": 281.7,
+        "size_mb": 166.0,
         "min_ios": "17",
         "ipad": true
       }
@@ -147,12 +147,12 @@
       "auto": {
         "developer": "Bold Learning Solutions, Inc.",
         "rating": 4.76,
-        "rating_count": 21517,
-        "version": "4.20260923",
-        "version_updated": "2026-10-05",
+        "rating_count": 21819,
+        "version": "4.20261201",
+        "version_updated": "2026-12-16",
         "released": "2011-07-15",
-        "size_mb": 43.8,
-        "min_ios": "16.6",
+        "size_mb": 45.4,
+        "min_ios": "18.0",
         "ipad": true
       }
     },
@@ -163,12 +163,12 @@
       "price_display": "$24.99 one-time",
       "auto": {
         "developer": "Anki Software LLC",
-        "rating": 4.04,
-        "rating_count": 2363,
-        "version": "25.09",
-        "version_updated": "2025-09-08",
+        "rating": 3.92,
+        "rating_count": 2544,
+        "version": "26.10.3",
+        "version_updated": "2026-12-12",
         "released": "2010-05-27",
-        "size_mb": 48.0,
+        "size_mb": 40.2,
         "min_ios": "15.2",
         "ipad": true
       }
@@ -181,11 +181,11 @@
       "auto": {
         "developer": "RemNote, LLC",
         "rating": 4.83,
-        "rating_count": 1657,
-        "version": "1.28.48",
-        "version_updated": "2026-10-15",
+        "rating_count": 1771,
+        "version": "1.30.29",
+        "version_updated": "2026-12-29",
         "released": "2023-01-22",
-        "size_mb": 184.6,
+        "size_mb": 215.9,
         "min_ios": "16.5",
         "ipad": true
       }
@@ -199,10 +199,10 @@
         "developer": "Fogarty Holdings LLC",
         "rating": 5,
         "rating_count": 3,
-        "version": "1.7.4",
-        "version_updated": "2026-10-15",
+        "version": "1.8.0",
+        "version_updated": "2026-11-14",
         "released": "2026-04-09",
-        "size_mb": 5.7,
+        "size_mb": 6.3,
         "min_ios": "17.0",
         "ipad": true
       }
@@ -215,11 +215,11 @@
       "auto": {
         "developer": "Pocket Prep, Inc.",
         "rating": 4.8,
-        "rating_count": 5041,
-        "version": "3.29.2",
-        "version_updated": "2026-10-01",
+        "rating_count": 5045,
+        "version": "3.30.2",
+        "version_updated": "2026-11-23",
         "released": "2020-04-20",
-        "size_mb": 103.2,
+        "size_mb": 104.0,
         "min_ios": "18.0",
         "ipad": true
       }
@@ -231,12 +231,12 @@
       "price_display": "Free to download; Ultra $12.49/month billed $149.99 annually, or $24.99/month, per Knowt’s plans page on 2026-08-09",
       "auto": {
         "developer": "Knowt Inc.",
-        "rating": 4.73,
-        "rating_count": 11064,
-        "version": "4.0.0",
-        "version_updated": "2026-10-15",
+        "rating": 4.72,
+        "rating_count": 11747,
+        "version": "4.13.0",
+        "version_updated": "2026-12-23",
         "released": "2023-10-13",
-        "size_mb": 156.9,
+        "size_mb": 166.8,
         "min_ios": "16.4",
         "ipad": true
       }
@@ -249,11 +249,11 @@
       "auto": {
         "developer": "MileIQ Inc.",
         "rating": 4.76,
-        "rating_count": 114835,
-        "version": "5.66.3",
-        "version_updated": "2026-09-16",
+        "rating_count": 117996,
+        "version": "5.66.8",
+        "version_updated": "2026-12-17",
         "released": "2013-01-15",
-        "size_mb": 122.5,
+        "size_mb": 122.8,
         "min_ios": "16.0",
         "ipad": false
       }
@@ -267,11 +267,11 @@
       "auto": {
         "developer": "Stride Health, Inc",
         "rating": 4.84,
-        "rating_count": 98190,
-        "version": "26.9.3",
-        "version_updated": "2026-09-28",
+        "rating_count": 101518,
+        "version": "26.12.0",
+        "version_updated": "2026-12-29",
         "released": "2015-10-12",
-        "size_mb": 105.3,
+        "size_mb": 105.5,
         "min_ios": "17.7",
         "ipad": true
       }
@@ -284,11 +284,11 @@
       "auto": {
         "developer": "Everlance Inc.",
         "rating": 4.83,
-        "rating_count": 52876,
-        "version": "5.5.5",
-        "version_updated": "2026-10-13",
+        "rating_count": 54461,
+        "version": "5.5.7",
+        "version_updated": "2026-11-02",
         "released": "2015-08-21",
-        "size_mb": 195.9,
+        "size_mb": 195.1,
         "min_ios": "15.0",
         "ipad": true
       }
@@ -300,12 +300,12 @@
       "price_display": "Free to download, capped at reporting 15 trips; Pro 11 USD/month excluding taxes, per Driversnote’s pricing page on 2026-08-10",
       "auto": {
         "developer": "Driversnote ApS",
-        "rating": 4.78,
-        "rating_count": 39153,
-        "version": "4.30.3",
-        "version_updated": "2026-10-10",
+        "rating": 4.79,
+        "rating_count": 39916,
+        "version": "4.31.6",
+        "version_updated": "2026-12-26",
         "released": "2014-11-18",
-        "size_mb": 111.8,
+        "size_mb": 118.7,
         "min_ios": "16.4",
         "ipad": false
       }
@@ -315,15 +315,15 @@
       "data_app": "Jobber",
       "developer_display": "Octopusapp",
       "track_id": 1014146758,
-      "price_display": "Free to download; Core $49/month or $29/month billed annually, Plus $499/month or $399/month billed annually, with additional users $29/month each, per Jobber’s pricing page on 2026-08-25",
+      "price_display": "Free to download; Core $49/month or $29/month billed annually, Connect $139/month or $99/month billed annually, Grow $199/month or $149/month billed annually, each for one user, with additional users $29/month each; Plus by contacting sales, per Jobber’s pricing page on 2026-12-30",
       "auto": {
         "developer": "Octopusapp Inc",
         "rating": 4.81,
-        "rating_count": 21272,
-        "version": "6.98.0",
-        "version_updated": "2026-10-13",
+        "rating_count": 22106,
+        "version": "6.106.0",
+        "version_updated": "2026-12-15",
         "released": "2015-08-21",
-        "size_mb": 268.7,
+        "size_mb": 308.6,
         "min_ios": "16.4",
         "ipad": true
       }
@@ -333,15 +333,15 @@
       "data_app": "Housecall Pro",
       "developer_display": "Codefied",
       "track_id": 692833651,
-      "price_display": "Free to download; Basic $59/month billed annually or $79/month, Essentials $149/month billed annually or $189/month, higher tiers by quote, excluding sales tax, per Housecall Pro’s pricing page on 2026-08-10",
+      "price_display": "Free to download; plan prices are shown only after a quiz about industry, team size and goals, and depend on the answers. One example: Essentials at a $299/month list price with 5 users, for an HVAC business with a team of 11 or more, per Housecall Pro’s pricing page on 2026-12-30",
       "auto": {
         "developer": "Codefied Inc.",
         "rating": 4.65,
-        "rating_count": 30976,
-        "version": "2026.9.29",
-        "version_updated": "2026-10-05",
+        "rating_count": 33283,
+        "version": "2026.12.22",
+        "version_updated": "2026-12-28",
         "released": "2013-09-01",
-        "size_mb": 614.3,
+        "size_mb": 408.9,
         "min_ios": "16.0",
         "ipad": true
       }
@@ -355,10 +355,10 @@
         "developer": "Fogarty Holdings LLC",
         "rating": 5,
         "rating_count": 2,
-        "version": "1.0.8",
-        "version_updated": "2026-10-01",
+        "version": "1.0.9",
+        "version_updated": "2026-10-20",
         "released": "2026-05-07",
-        "size_mb": 11.7,
+        "size_mb": 11.8,
         "min_ios": "17.0",
         "ipad": true
       }
@@ -371,7 +371,7 @@
       "auto": {
         "developer": "Cloze, Inc.",
         "rating": 4.66,
-        "rating_count": 2835,
+        "rating_count": 2908,
         "version": "2026.5",
         "version_updated": "2026-05-18",
         "released": "2013-02-19",
@@ -385,15 +385,15 @@
       "data_app": "Contacts Journal",
       "developer_display": "Zaal",
       "track_id": 327685977,
-      "price_display": "Free to download with in-app purchases; no price is published on the developer’s site",
+      "price_display": "Free to download with in-app purchases, including “Unlimited Personal Plan” at $29.99 and “CJ Premium Plan (1 year)” at $59.99, per its App Store purchase list on 2026-12-30",
       "auto": {
         "developer": "zaal LLC",
         "rating": 4.73,
-        "rating_count": 2457,
-        "version": "7.1.2",
-        "version_updated": "2026-10-07",
+        "rating_count": 2498,
+        "version": "7.2.5",
+        "version_updated": "2026-12-10",
         "released": "2009-09-14",
-        "size_mb": 80.9,
+        "size_mb": 76.4,
         "min_ios": "17.0",
         "ipad": true
       }
@@ -406,12 +406,12 @@
       "price_display": "No free tier; Premium $12/month billed annually, $16 quarterly or $20 monthly, Professional $20/$27/$34, each with a 7-day trial, per Dex’s pricing page on 2026-08-12",
       "auto": {
         "developer": "Dana HQ, Inc.",
-        "rating": 4.41,
-        "rating_count": 262,
-        "version": "3.75.0",
-        "version_updated": "2026-10-07",
+        "rating": 4.42,
+        "rating_count": 272,
+        "version": "3.98.0",
+        "version_updated": "2026-12-23",
         "released": "2021-03-30",
-        "size_mb": 183.8,
+        "size_mb": 188.9,
         "min_ios": "18.0",
         "ipad": true
       }
@@ -424,12 +424,12 @@
       "price_display": "Free for up to 1,000 contacts, credit card required; Pro $10/month, Team $40 per seat/month, per Mesh’s pricing page on 2026-08-12",
       "auto": {
         "developer": "Clay Software, Inc.",
-        "rating": 4.41,
-        "rating_count": 763,
-        "version": "2026.7",
-        "version_updated": "2026-10-16",
+        "rating": 4.39,
+        "rating_count": 774,
+        "version": "2026.10",
+        "version_updated": "2026-12-21",
         "released": "2019-11-07",
-        "size_mb": 411.2,
+        "size_mb": 429.4,
         "min_ios": "17.0",
         "ipad": true
       }
@@ -442,10 +442,10 @@
       "price_display": "Free forever with no card, syncing one account and up to 1,000 contacts; Premium from $9.99/user per month billed annually or $13.99 monthly; Teams from $12.99 or $17.99, per Contacts+ pricing page on 2026-08-12",
       "auto": {
         "developer": "FullContact Inc.",
-        "rating": 4.55,
-        "rating_count": 5813,
-        "version": "26.09.0",
-        "version_updated": "2026-09-15",
+        "rating": 4.54,
+        "rating_count": 5824,
+        "version": "26.11.0",
+        "version_updated": "2026-11-26",
         "released": "2012-12-06",
         "size_mb": 54.4,
         "min_ios": "15.0",
@@ -460,7 +460,7 @@
       "auto": {
         "developer": "CircleBack, Inc.",
         "rating": 4.45,
-        "rating_count": 2550,
+        "rating_count": 2554,
         "version": "3.3.8",
         "version_updated": "2026-05-18",
         "released": "2015-01-29",
@@ -494,11 +494,11 @@
       "auto": {
         "developer": "Todoist Inc.",
         "rating": 4.8,
-        "rating_count": 129866,
-        "version": "26.10.12",
-        "version_updated": "2026-10-12",
+        "rating_count": 132053,
+        "version": "26.12.21",
+        "version_updated": "2026-12-21",
         "released": "2012-11-18",
-        "size_mb": 384.9,
+        "size_mb": 410.3,
         "min_ios": "17.0",
         "ipad": true
       }
@@ -512,11 +512,11 @@
       "auto": {
         "developer": "Appest Limited",
         "rating": 4.86,
-        "rating_count": 46434,
-        "version": "8.2.22",
-        "version_updated": "2026-10-12",
+        "rating_count": 47784,
+        "version": "8.3.10",
+        "version_updated": "2026-11-23",
         "released": "2013-06-19",
-        "size_mb": 328.9,
+        "size_mb": 324.2,
         "min_ios": "15.5",
         "ipad": true
       }
@@ -529,9 +529,9 @@
       "auto": {
         "developer": "Apple Inc.",
         "rating": 4.83,
-        "rating_count": 1036608,
-        "version": "2.6",
-        "version_updated": "2026-09-14",
+        "rating_count": 1103598,
+        "version": "2.10",
+        "version_updated": "2026-10-19",
         "released": "2016-05-23",
         "size_mb": 9.4,
         "min_ios": "10.0",
@@ -546,12 +546,12 @@
       "auto": {
         "developer": "Google LLC",
         "rating": 4.8,
-        "rating_count": 107296,
-        "version": "26.41.0",
-        "version_updated": "2026-10-14",
+        "rating_count": 109311,
+        "version": "26.50.0",
+        "version_updated": "2026-12-16",
         "released": "2018-04-27",
-        "size_mb": 175.7,
-        "min_ios": "17.0",
+        "size_mb": 151.3,
+        "min_ios": "18.0",
         "ipad": true
       }
     },
@@ -563,11 +563,11 @@
       "auto": {
         "developer": "Microsoft Corporation",
         "rating": 4.72,
-        "rating_count": 268746,
-        "version": "2.177",
-        "version_updated": "2026-07-06",
+        "rating_count": 272355,
+        "version": "2.185",
+        "version_updated": "2026-12-23",
         "released": "2017-04-19",
-        "size_mb": 167.6,
+        "size_mb": 170.6,
         "min_ios": "17.6",
         "ipad": true
       }
@@ -580,11 +580,11 @@
       "auto": {
         "developer": "unorderly GmbH",
         "rating": 4.79,
-        "rating_count": 167653,
-        "version": "4.6.4",
-        "version_updated": "2026-09-29",
+        "rating_count": 170581,
+        "version": "5.0.3",
+        "version_updated": "2026-12-23",
         "released": "2020-04-09",
-        "size_mb": 290.9,
+        "size_mb": 341.2,
         "min_ios": "18.0",
         "ipad": true
       }
@@ -597,11 +597,11 @@
       "auto": {
         "developer": "Sortly Inc.",
         "rating": 4.73,
-        "rating_count": 9535,
-        "version": "10.27.5",
-        "version_updated": "2026-10-14",
+        "rating_count": 9630,
+        "version": "10.32.2",
+        "version_updated": "2026-12-14",
         "released": "2012-06-05",
-        "size_mb": 58.8,
+        "size_mb": 76.2,
         "min_ios": "18.5",
         "ipad": true
       }
@@ -615,11 +615,11 @@
       "auto": {
         "developer": "ORCA SCAN LIMITED",
         "rating": 4.7,
-        "rating_count": 1866,
-        "version": "12.8.0",
-        "version_updated": "2026-10-08",
+        "rating_count": 1868,
+        "version": "12.10.1",
+        "version_updated": "2026-11-25",
         "released": "2016-11-03",
-        "size_mb": 10.0,
+        "size_mb": 11.2,
         "min_ios": "13.0",
         "ipad": true
       }
@@ -632,12 +632,12 @@
       "price_display": "Personal plan free with 1 member, 100 items and 1 location; Business $24 per team per month, or $288 annually, per BoxHero’s pricing page on 2026-08-21",
       "auto": {
         "developer": "BGPworks",
-        "rating": 4.55,
-        "rating_count": 175,
-        "version": "3.59.3",
-        "version_updated": "2026-10-12",
+        "rating": 4.58,
+        "rating_count": 185,
+        "version": "3.62.0",
+        "version_updated": "2026-12-22",
         "released": "2019-05-23",
-        "size_mb": 85.7,
+        "size_mb": 61.8,
         "min_ios": "15.5",
         "ipad": true
       }
@@ -651,8 +651,8 @@
         "developer": "Fogarty Holdings LLC",
         "rating": 5,
         "rating_count": 1,
-        "version": "1.2.1",
-        "version_updated": "2026-10-03",
+        "version": "1.2.2",
+        "version_updated": "2026-10-18",
         "released": "2026-08-06",
         "size_mb": 2.6,
         "min_ios": "17.0",
@@ -667,11 +667,11 @@
       "auto": {
         "developer": "Grailr LLC",
         "rating": 4.7,
-        "rating_count": 87594,
-        "version": "6.9.2",
-        "version_updated": "2026-10-09",
+        "rating_count": 88639,
+        "version": "6.10.1",
+        "version_updated": "2026-12-12",
         "released": "2015-03-19",
-        "size_mb": 432.5,
+        "size_mb": 451.9,
         "min_ios": "15.0",
         "ipad": true
       }
@@ -684,7 +684,7 @@
       "auto": {
         "developer": "Weather Underground, LLC",
         "rating": 3.91,
-        "rating_count": 31720,
+        "rating_count": 31850,
         "version": "6.21",
         "version_updated": "2025-06-30",
         "released": "2011-12-21",
@@ -701,11 +701,11 @@
       "auto": {
         "developer": "Electric Dream Machine LLC",
         "rating": 4.69,
-        "rating_count": 9554,
-        "version": "27.0.3",
-        "version_updated": "2026-09-14",
+        "rating_count": 9743,
+        "version": "27.2.0",
+        "version_updated": "2026-11-22",
         "released": "2016-01-12",
-        "size_mb": 328.2,
+        "size_mb": 235.4,
         "min_ios": "17.0",
         "ipad": true
       }
@@ -718,9 +718,9 @@
       "auto": {
         "developer": "Maple Media Apps, LLC",
         "rating": 4.76,
-        "rating_count": 18941,
-        "version": "9.6.82",
-        "version_updated": "2026-09-28",
+        "rating_count": 18939,
+        "version": "9.6.83",
+        "version_updated": "2026-11-05",
         "released": "2014-04-03",
         "size_mb": 521.7,
         "min_ios": "15.0",
@@ -735,11 +735,11 @@
       "auto": {
         "developer": "The Grizzly Labs",
         "rating": 4.9,
-        "rating_count": 1370266,
-        "version": "8.15.1",
-        "version_updated": "2026-10-16",
+        "rating_count": 1388202,
+        "version": "8.17",
+        "version_updated": "2026-12-16",
         "released": "2010-06-22",
-        "size_mb": 104.6,
+        "size_mb": 102.0,
         "min_ios": "17.0",
         "ipad": true
       }
@@ -751,12 +751,12 @@
       "price_display": "Free to download; Adobe publishes no price for Adobe Scan. The App Store in-app-purchase list shows Adobe Scan Premium items from $3.99 to $69.99 and Adobe Scan Plus at $4.99/month or $19.99/year, read on 2026-08-26",
       "auto": {
         "developer": "Adobe Inc.",
-        "rating": 4.88,
-        "rating_count": 1600566,
-        "version": "26.10.15",
-        "version_updated": "2026-10-14",
+        "rating": 4.87,
+        "rating_count": 1619989,
+        "version": "26.12.11",
+        "version_updated": "2026-12-16",
         "released": "2017-05-31",
-        "size_mb": 419.7,
+        "size_mb": 483.6,
         "min_ios": "18.0",
         "ipad": true
       }
@@ -769,13 +769,98 @@
       "auto": {
         "developer": "INTSIG Information Co., Ltd",
         "rating": 4.84,
-        "rating_count": 1948932,
-        "version": "7.27.0",
-        "version_updated": "2026-10-08",
+        "rating_count": 2026920,
+        "version": "7.32.5",
+        "version_updated": "2026-12-29",
         "released": "2010-08-28",
-        "size_mb": 401.0,
+        "size_mb": 416.7,
         "min_ios": "15.0",
         "ipad": false
+      }
+    },
+    "invoice-simple": {
+      "display_name": "Invoice Simple",
+      "data_app": "Invoice Simple",
+      "track_id": 694831622,
+      "price_display": "Free to download; list prices are Essentials $6.99/month or $83.88/year, Plus $14.99/month or $179.88/year, Premium $21.99/month or $263.88/year, before a limited-time discount, per Invoice Simple’s pricing page on 2026-12-30",
+      "auto": {
+        "developer": "Zenvoice Inc.",
+        "rating": 4.87,
+        "rating_count": 122866,
+        "version": "7.4.2",
+        "version_updated": "2026-12-16",
+        "released": "2013-09-18",
+        "size_mb": 236.9,
+        "min_ios": "16.4",
+        "ipad": true
+      }
+    },
+    "invoice2go": {
+      "display_name": "Invoice2go",
+      "data_app": "Invoice2go",
+      "track_id": 540236748,
+      "price_display": "Free to download; Starter $7.99/month or $79.99/year, Professional $11.99/month or $119.99/year, Premium $44.99/month or $449.99/year, per Invoice2go’s pricing page on 2026-12-29",
+      "auto": {
+        "developer": "Invoice2Go, LLC",
+        "rating": 4.85,
+        "rating_count": 56205,
+        "version": "11.171.0",
+        "version_updated": "2026-11-05",
+        "released": "2012-08-07",
+        "size_mb": 191.3,
+        "min_ios": "15.0",
+        "ipad": true
+      }
+    },
+    "zoho-invoice": {
+      "display_name": "Zoho Invoice",
+      "data_app": "Zoho Invoice",
+      "track_id": 413017364,
+      "price_display": "Free, up to 500 invoices a year, per Zoho Invoice’s pricing page on 2026-12-29",
+      "auto": {
+        "developer": "Zoho Corporation",
+        "rating": 4.86,
+        "rating_count": 15611,
+        "version": "5.3.8",
+        "version_updated": "2026-12-29",
+        "released": "2011-01-08",
+        "size_mb": 469.7,
+        "min_ios": "16.0",
+        "ipad": true
+      }
+    },
+    "square-invoices": {
+      "display_name": "Square Invoices",
+      "data_app": "Square Invoices",
+      "track_id": 1405254630,
+      "price_display": "Free to download; Square Free $0/month, Square Plus $49/month and Square Premium $149/month, each per location and plus processing fees, per Square’s pricing page on 2026-12-29",
+      "auto": {
+        "developer": "Block, Inc.",
+        "rating": 4.83,
+        "rating_count": 93772,
+        "version": "7.38",
+        "version_updated": "2026-12-14",
+        "released": "2019-03-26",
+        "size_mb": 760.8,
+        "min_ios": "17.1",
+        "ipad": true
+      }
+    },
+    "joist": {
+      "display_name": "Joist",
+      "data_app": "Joist",
+      "track_id": 592163563,
+      "price_display": "Free to download; Basics $10/month or $8.34/month billed annually, Pro $17/month or $14.17/month billed annually, with Elite and Run above them, before promotional discounts, per Joist’s pricing page on 2026-12-29",
+      "auto": {
+        "developer": "Joist Software Inc.",
+        "rating": 4.75,
+        "rating_count": 14809,
+        "version": "3.178.0",
+        "version_updated": "2026-12-16",
+        "released": "2013-01-15",
+        "size_mb": 215.7,
+        "min_ios": "16.0",
+        "ipad": true
       }
     }
   },
@@ -887,6 +972,18 @@
     "adobe-scan-vs-camscanner.html": [
       "adobe-scan",
       "camscanner"
+    ],
+    "invoice-simple-vs-invoice2go.html": [
+      "invoice-simple",
+      "invoice2go"
+    ],
+    "zoho-invoice-vs-square-invoices.html": [
+      "zoho-invoice",
+      "square-invoices"
+    ],
+    "joist-vs-jobber.html": [
+      "joist",
+      "jobber"
     ]
   }
 }
