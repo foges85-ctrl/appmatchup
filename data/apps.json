@@ -5,7 +5,7 @@
       "display_name": "Fing",
       "data_app": "Fing",
       "track_id": 430921107,
-      "price_display": "Free to download; Premium $7.99/month or $69.99/year, Professional $16.99/month or $149.99/year, per Fing’s pricing page on 2026-08-08",
+      "price_display": "Free to download; Premium $7.99/month or $79.99/year, Professional $16.99/month or $169.99/year, per Fing’s pricing page on 2026-12-31",
       "auto": {
         "developer": "Fing Limited",
         "rating": 4.65,
@@ -56,7 +56,7 @@
       "display_name": "iNet Pro",
       "data_app": "iNet Pro",
       "track_id": 305242949,
-      "price_display": "$11.99",
+      "price_display": "$9.99, per its App Store listing on 2026-12-31",
       "auto": {
         "developer": "BananaGlue GmbH",
         "rating": 4.7,
@@ -74,7 +74,7 @@
       "data_app": "IP Scanner",
       "developer_display": "Matia Labs",
       "track_id": 6443819966,
-      "price_display": "Free to download; a Pro unlock is available as an in-app purchase, price not stated on the listing",
+      "price_display": "Free to download; “IP Scanner Pro Upgrade (iOS)” at $19.99 as an in-app purchase, per its App Store purchase list on 2026-12-31",
       "auto": {
         "developer": "MATIA LABS, INC.",
         "rating": 4.64,
@@ -91,7 +91,7 @@
       "display_name": "iNet",
       "data_app": "iNet",
       "track_id": 340793353,
-      "price_display": "Free to download; further features unlock via in-app purchase, price not stated on the listing",
+      "price_display": "Free to download; “iNet Pro upgrade” at $9.99 and “Custom Device Photos” at $2.99 as in-app purchases, per its App Store purchase list on 2026-12-31",
       "auto": {
         "developer": "BananaGlue GmbH",
         "rating": 4.54,
@@ -125,7 +125,7 @@
       "display_name": "Quizlet",
       "data_app": "Quizlet",
       "track_id": 546473125,
-      "price_display": "Free to download; paid subscription tiers, prices not verified here",
+      "price_display": "Free to download; Plus $7.99/month or $35.99/year, Plus Unlimited $9.99/month or $44.99/year, per Quizlet’s upgrade page on 2026-12-31",
       "auto": {
         "developer": "Quizlet Inc",
         "rating": 4.78,
@@ -143,7 +143,7 @@
       "data_app": "Brainscape",
       "developer_display": "Bold Learning Solutions",
       "track_id": 442415567,
-      "price_display": "Free to download; Pro $7.99/month billed yearly, per Brainscape’s pricing page on 2026-08-08",
+      "price_display": "Free to download; Pro $7.99/month billed yearly, per Brainscape’s pricing page on 2026-12-31",
       "auto": {
         "developer": "Bold Learning Solutions, Inc.",
         "rating": 4.76,
@@ -211,7 +211,7 @@
       "display_name": "Pocket Prep",
       "data_app": "Pocket Prep",
       "track_id": 1501744813,
-      "price_display": "Free to download; Premium $20.99/month, $49.99 for three months, or $124.99/year, per Pocket Prep’s exam pages on 2026-08-09",
+      "price_display": "Free to download; Premium $20.99/month, $49.99 for three months, or $124.99/year, per Pocket Prep’s exam pages on 2026-12-31",
       "auto": {
         "developer": "Pocket Prep, Inc.",
         "rating": 4.8,
@@ -228,7 +228,7 @@
       "display_name": "Knowt",
       "data_app": "Knowt",
       "track_id": 6463744184,
-      "price_display": "Free to download; Ultra $12.49/month billed $149.99 annually, or $24.99/month, per Knowt’s plans page on 2026-08-09",
+      "price_display": "Free to download; Ultra for students $7.99/month billed $95.99 annually, or $24.99/month, per Knowt’s plans page on 2026-12-31",
       "auto": {
         "developer": "Knowt Inc.",
         "rating": 4.72,
@@ -245,7 +245,7 @@
       "display_name": "MileIQ",
       "data_app": "MileIQ",
       "track_id": 578830929,
-      "price_display": "Free to download, capped at 40 drives per month; Unlimited $11.66/month billed annually or $13.99 monthly, per MileIQ’s pricing page on 2026-08-10",
+      "price_display": "Free to download, capped at 40 drives per month; Unlimited $11.66/month billed annually or $13.99 monthly, per MileIQ’s pricing page on 2026-12-31",
       "auto": {
         "developer": "MileIQ Inc.",
         "rating": 4.76,
@@ -280,7 +280,7 @@
       "display_name": "Everlance",
       "data_app": "Everlance",
       "track_id": 985378916,
-      "price_display": "Free to download, Basic capped at 30 trips per month; paid Starter and Professional tiers exist but Everlance’s pricing page returned conflicting figures on 2026-08-10, so no price is quoted here",
+      "price_display": "Free to download, Basic capped at 30 trips per month; Starter $89.99/year or $10.99/month, Professional $119.99/year or $19.99/month, as displayed on Everlance’s pricing page on 2026-12-31",
       "auto": {
         "developer": "Everlance Inc.",
         "rating": 4.83,
@@ -297,7 +297,7 @@
       "display_name": "Driversnote",
       "data_app": "Driversnote",
       "track_id": 924418916,
-      "price_display": "Free to download, capped at reporting 15 trips; Pro 11 USD/month excluding taxes, per Driversnote’s pricing page on 2026-08-10",
+      "price_display": "Free to download, capped at reporting 15 trips; Pro 11 USD/month excluding taxes, per Driversnote’s pricing page on 2026-12-31",
       "auto": {
         "developer": "Driversnote ApS",
         "rating": 4.79,
@@ -490,7 +490,7 @@
       "display_name": "Todoist",
       "data_app": "Todoist",
       "track_id": 572688855,
-      "price_display": "Free on the Beginner plan; Pro $7/month or $60/year; Business $10/user per month or $8/user per month billed yearly, per Todoist’s pricing FAQ on 2026-08-21",
+      "price_display": "Free on the Beginner plan; Pro $7/month or $60/year; Business $10/user per month or $8/user per month billed yearly, per Todoist’s pricing FAQ on 2026-12-31",
       "auto": {
         "developer": "Todoist Inc.",
         "rating": 4.8,
@@ -508,7 +508,7 @@
       "data_app": "TickTick",
       "developer_display": "Appest",
       "track_id": 626144601,
-      "price_display": "Free; Premium US$49.99 a year, per TickTick’s upgrade page on 2026-08-21",
+      "price_display": "Free; Premium US$49.99 a year, per TickTick’s upgrade page, or $4.99/month through the App Store, both on 2026-12-31",
       "auto": {
         "developer": "Appest Limited",
         "rating": 4.86,
@@ -576,7 +576,7 @@
       "display_name": "Structured",
       "data_app": "Structured",
       "track_id": 1499198946,
-      "price_display": "Free to download; Structured Pro US$6.99/month, US$29.99/year or US$99.99 once, per Structured’s help centre on 2026-08-24",
+      "price_display": "Free to download; Structured Pro US$6.99/month, US$29.99/year or US$99.99 once, per Structured’s help center on 2026-08-24",
       "auto": {
         "developer": "unorderly GmbH",
         "rating": 4.79,
@@ -611,7 +611,7 @@
       "data_app": "Orca Scan",
       "developer_display": "Orca Scan",
       "track_id": 1161117971,
-      "price_display": "Free forever plan at $0; Starter $49/month or $39/month billed annually; Business $99/month or $79/month billed annually; Enterprise $500/month or $400/month billed annually, per Orca Scan’s pricing page on 2026-08-21",
+      "price_display": "Free forever plan at $0; Starter $49/month or $39/month billed annually; Business $99/month or $79/month billed annually; Enterprise by contacting sales, per Orca Scan’s pricing page on 2026-12-31",
       "auto": {
         "developer": "ORCA SCAN LIMITED",
         "rating": 4.7,
@@ -629,7 +629,7 @@
       "data_app": "BoxHero",
       "developer_display": "BGPworks",
       "track_id": 1325512157,
-      "price_display": "Personal plan free with 1 member, 100 items and 1 location; Business $24 per team per month, or $288 annually, per BoxHero’s pricing page on 2026-08-21",
+      "price_display": "Personal plan free with 1 member, 100 items and 1 location; Business $30 per team per month, or $24 per month billed annually at $288, per BoxHero’s pricing page on 2026-12-31",
       "auto": {
         "developer": "BGPworks",
         "rating": 4.58,
