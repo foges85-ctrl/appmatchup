@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29",
+  "fetched_at": "2026-12-31",
   "apps": {
     "fing": {
       "display_name": "Fing",
@@ -9,7 +9,7 @@
       "auto": {
         "developer": "Fing Limited",
         "rating": 4.65,
-        "rating_count": 117255,
+        "rating_count": 117277,
         "version": "12.13.7",
         "version_updated": "2026-12-17",
         "released": "2011-04-19",
@@ -26,7 +26,7 @@
       "auto": {
         "developer": "Ubiquiti Inc.",
         "rating": 4.8,
-        "rating_count": 42570,
+        "rating_count": 42615,
         "version": "1.38.0",
         "version_updated": "2026-12-03",
         "released": "2018-08-04",
@@ -43,7 +43,7 @@
       "auto": {
         "developer": "Jiri Techet",
         "rating": 4.79,
-        "rating_count": 9325,
+        "rating_count": 9327,
         "version": "9.3",
         "version_updated": "2026-12-07",
         "released": "2012-09-18",
@@ -129,7 +129,7 @@
       "auto": {
         "developer": "Quizlet Inc",
         "rating": 4.78,
-        "rating_count": 1156337,
+        "rating_count": 1156515,
         "version": "10.65",
         "version_updated": "2026-12-14",
         "released": "2012-08-09",
@@ -147,7 +147,7 @@
       "auto": {
         "developer": "Bold Learning Solutions, Inc.",
         "rating": 4.76,
-        "rating_count": 21819,
+        "rating_count": 21829,
         "version": "4.20261201",
         "version_updated": "2026-12-16",
         "released": "2011-07-15",
@@ -164,7 +164,7 @@
       "auto": {
         "developer": "Anki Software LLC",
         "rating": 3.92,
-        "rating_count": 2544,
+        "rating_count": 2545,
         "version": "26.10.3",
         "version_updated": "2026-12-12",
         "released": "2010-05-27",
@@ -232,9 +232,9 @@
       "auto": {
         "developer": "Knowt Inc.",
         "rating": 4.72,
-        "rating_count": 11747,
-        "version": "4.13.0",
-        "version_updated": "2026-12-23",
+        "rating_count": 11753,
+        "version": "4.13.3",
+        "version_updated": "2026-12-31",
         "released": "2023-10-13",
         "size_mb": 166.8,
         "min_ios": "16.4",
@@ -249,7 +249,7 @@
       "auto": {
         "developer": "MileIQ Inc.",
         "rating": 4.76,
-        "rating_count": 117996,
+        "rating_count": 118080,
         "version": "5.66.8",
         "version_updated": "2026-12-17",
         "released": "2013-01-15",
@@ -267,7 +267,7 @@
       "auto": {
         "developer": "Stride Health, Inc",
         "rating": 4.84,
-        "rating_count": 101518,
+        "rating_count": 101696,
         "version": "26.12.0",
         "version_updated": "2026-12-29",
         "released": "2015-10-12",
@@ -284,9 +284,9 @@
       "auto": {
         "developer": "Everlance Inc.",
         "rating": 4.83,
-        "rating_count": 54461,
-        "version": "5.5.7",
-        "version_updated": "2026-11-02",
+        "rating_count": 54490,
+        "version": "5.5.8",
+        "version_updated": "2026-12-31",
         "released": "2015-08-21",
         "size_mb": 195.1,
         "min_ios": "15.0",
@@ -301,7 +301,7 @@
       "auto": {
         "developer": "Driversnote ApS",
         "rating": 4.79,
-        "rating_count": 39916,
+        "rating_count": 39935,
         "version": "4.31.6",
         "version_updated": "2026-12-26",
         "released": "2014-11-18",
@@ -319,7 +319,7 @@
       "auto": {
         "developer": "Octopusapp Inc",
         "rating": 4.81,
-        "rating_count": 22106,
+        "rating_count": 22147,
         "version": "6.106.0",
         "version_updated": "2026-12-15",
         "released": "2015-08-21",
@@ -337,7 +337,7 @@
       "auto": {
         "developer": "Codefied Inc.",
         "rating": 4.65,
-        "rating_count": 33283,
+        "rating_count": 33331,
         "version": "2026.12.22",
         "version_updated": "2026-12-28",
         "released": "2013-09-01",
@@ -371,7 +371,7 @@
       "auto": {
         "developer": "Cloze, Inc.",
         "rating": 4.66,
-        "rating_count": 2908,
+        "rating_count": 2907,
         "version": "2026.5",
         "version_updated": "2026-05-18",
         "released": "2013-02-19",
@@ -460,7 +460,7 @@
       "auto": {
         "developer": "CircleBack, Inc.",
         "rating": 4.45,
-        "rating_count": 2554,
+        "rating_count": 2555,
         "version": "3.3.8",
         "version_updated": "2026-05-18",
         "released": "2015-01-29",
@@ -494,7 +494,7 @@
       "auto": {
         "developer": "Todoist Inc.",
         "rating": 4.8,
-        "rating_count": 132053,
+        "rating_count": 132105,
         "version": "26.12.21",
         "version_updated": "2026-12-21",
         "released": "2012-11-18",
@@ -512,7 +512,7 @@
       "auto": {
         "developer": "Appest Limited",
         "rating": 4.86,
-        "rating_count": 47784,
+        "rating_count": 47810,
         "version": "8.3.10",
         "version_updated": "2026-11-23",
         "released": "2013-06-19",
@@ -529,7 +529,7 @@
       "auto": {
         "developer": "Apple Inc.",
         "rating": 4.83,
-        "rating_count": 1103598,
+        "rating_count": 1105103,
         "version": "2.10",
         "version_updated": "2026-10-19",
         "released": "2016-05-23",
@@ -546,7 +546,7 @@
       "auto": {
         "developer": "Google LLC",
         "rating": 4.8,
-        "rating_count": 109311,
+        "rating_count": 109360,
         "version": "26.50.0",
         "version_updated": "2026-12-16",
         "released": "2018-04-27",
@@ -563,7 +563,7 @@
       "auto": {
         "developer": "Microsoft Corporation",
         "rating": 4.72,
-        "rating_count": 272355,
+        "rating_count": 272433,
         "version": "2.185",
         "version_updated": "2026-12-23",
         "released": "2017-04-19",
@@ -580,7 +580,7 @@
       "auto": {
         "developer": "unorderly GmbH",
         "rating": 4.79,
-        "rating_count": 170581,
+        "rating_count": 170659,
         "version": "5.0.3",
         "version_updated": "2026-12-23",
         "released": "2020-04-09",
@@ -597,7 +597,7 @@
       "auto": {
         "developer": "Sortly Inc.",
         "rating": 4.73,
-        "rating_count": 9630,
+        "rating_count": 9631,
         "version": "10.32.2",
         "version_updated": "2026-12-14",
         "released": "2012-06-05",
@@ -667,7 +667,7 @@
       "auto": {
         "developer": "Grailr LLC",
         "rating": 4.7,
-        "rating_count": 88639,
+        "rating_count": 88665,
         "version": "6.10.1",
         "version_updated": "2026-12-12",
         "released": "2015-03-19",
@@ -684,7 +684,7 @@
       "auto": {
         "developer": "Weather Underground, LLC",
         "rating": 3.91,
-        "rating_count": 31850,
+        "rating_count": 31855,
         "version": "6.21",
         "version_updated": "2025-06-30",
         "released": "2011-12-21",
@@ -701,7 +701,7 @@
       "auto": {
         "developer": "Electric Dream Machine LLC",
         "rating": 4.69,
-        "rating_count": 9743,
+        "rating_count": 9747,
         "version": "27.2.0",
         "version_updated": "2026-11-22",
         "released": "2016-01-12",
@@ -718,7 +718,7 @@
       "auto": {
         "developer": "Maple Media Apps, LLC",
         "rating": 4.76,
-        "rating_count": 18939,
+        "rating_count": 18938,
         "version": "9.6.83",
         "version_updated": "2026-11-05",
         "released": "2014-04-03",
@@ -735,7 +735,7 @@
       "auto": {
         "developer": "The Grizzly Labs",
         "rating": 4.9,
-        "rating_count": 1388202,
+        "rating_count": 1388656,
         "version": "8.17",
         "version_updated": "2026-12-16",
         "released": "2010-06-22",
@@ -752,7 +752,7 @@
       "auto": {
         "developer": "Adobe Inc.",
         "rating": 4.87,
-        "rating_count": 1619989,
+        "rating_count": 1620409,
         "version": "26.12.11",
         "version_updated": "2026-12-16",
         "released": "2017-05-31",
@@ -769,7 +769,7 @@
       "auto": {
         "developer": "INTSIG Information Co., Ltd",
         "rating": 4.84,
-        "rating_count": 2026920,
+        "rating_count": 2028531,
         "version": "7.32.5",
         "version_updated": "2026-12-29",
         "released": "2010-08-28",
@@ -786,7 +786,7 @@
       "auto": {
         "developer": "Zenvoice Inc.",
         "rating": 4.87,
-        "rating_count": 122866,
+        "rating_count": 122864,
         "version": "7.4.2",
         "version_updated": "2026-12-16",
         "released": "2013-09-18",
@@ -803,7 +803,7 @@
       "auto": {
         "developer": "Invoice2Go, LLC",
         "rating": 4.85,
-        "rating_count": 56205,
+        "rating_count": 56213,
         "version": "11.171.0",
         "version_updated": "2026-11-05",
         "released": "2012-08-07",
@@ -820,7 +820,7 @@
       "auto": {
         "developer": "Zoho Corporation",
         "rating": 4.86,
-        "rating_count": 15611,
+        "rating_count": 15620,
         "version": "5.3.8",
         "version_updated": "2026-12-29",
         "released": "2011-01-08",
@@ -837,7 +837,7 @@
       "auto": {
         "developer": "Block, Inc.",
         "rating": 4.83,
-        "rating_count": 93772,
+        "rating_count": 93787,
         "version": "7.38",
         "version_updated": "2026-12-14",
         "released": "2019-03-26",
@@ -854,12 +854,117 @@
       "auto": {
         "developer": "Joist Software Inc.",
         "rating": 4.75,
-        "rating_count": 14809,
+        "rating_count": 14824,
         "version": "3.178.0",
         "version_updated": "2026-12-16",
         "released": "2013-01-15",
         "size_mb": 215.7,
         "min_ios": "16.0",
+        "ipad": true
+      }
+    },
+    "1password": {
+      "display_name": "1Password",
+      "data_app": "1Password",
+      "developer_display": "1Password",
+      "track_id": 1511601750,
+      "price_display": "Free to download, with a 14-day trial and no free plan; Individual $3.99/month billed yearly or $4.99 billed monthly, Families $5.99/month billed yearly or $7.99 billed monthly, before a first-year discount for new customers, per 1Password’s pricing page on 2026-12-31",
+      "auto": {
+        "developer": "AgileBits Inc.",
+        "rating": 4.66,
+        "rating_count": 50656,
+        "version": "8.12.50",
+        "version_updated": "2026-12-15",
+        "released": "2022-08-09",
+        "size_mb": 427.9,
+        "min_ios": "18.0",
+        "ipad": true
+      }
+    },
+    "bitwarden": {
+      "display_name": "Bitwarden",
+      "data_app": "Bitwarden",
+      "track_id": 1137397744,
+      "price_display": "Free plan; Premium $1.65/month billed annually at $19.80, Families $3.99/month billed annually at $47.88, per Bitwarden’s pricing page on 2026-12-31",
+      "auto": {
+        "developer": "Bitwarden Inc",
+        "rating": 4.76,
+        "rating_count": 39276,
+        "version": "2026.12.0",
+        "version_updated": "2026-12-11",
+        "released": "2016-09-02",
+        "size_mb": 132.1,
+        "min_ios": "15.0",
+        "ipad": true
+      }
+    },
+    "nordpass": {
+      "display_name": "NordPass",
+      "data_app": "NordPass",
+      "developer_display": "Nord Security",
+      "track_id": 1486322860,
+      "price_display": "Free plan; Premium $35.88 and Family $71.88 for a year before a first-term discount, per NordPass’s plans page on 2026-12-31",
+      "auto": {
+        "developer": "Nordvpn S.A.",
+        "rating": 4.65,
+        "rating_count": 13597,
+        "version": "4.20",
+        "version_updated": "2026-12-28",
+        "released": "2019-11-17",
+        "size_mb": 108.1,
+        "min_ios": "18.0",
+        "ipad": true
+      }
+    },
+    "proton-pass": {
+      "display_name": "Proton Pass",
+      "data_app": "Proton Pass",
+      "track_id": 6443490629,
+      "price_display": "Free plan; Pass Plus $4.99/month or $2.99/month billed yearly at $35.88, Pass Family $6.99/month or $4.99/month billed yearly at $59.88, per Proton’s pricing page on 2026-12-31",
+      "auto": {
+        "developer": "Proton AG",
+        "rating": 4.84,
+        "rating_count": 9849,
+        "version": "1.25.0",
+        "version_updated": "2026-12-14",
+        "released": "2023-06-27",
+        "size_mb": 287.9,
+        "min_ios": "17.0",
+        "ipad": true
+      }
+    },
+    "keeper": {
+      "display_name": "Keeper",
+      "data_app": "Keeper",
+      "developer_display": "Keeper Security",
+      "track_id": 287170072,
+      "price_display": "Free plan; Personal $3.58/month billed annually at $42.99, Family $7.67/month billed annually at $91.99, per Keeper’s pricing page on 2026-12-31",
+      "auto": {
+        "developer": "Callpod Inc.",
+        "rating": 4.9,
+        "rating_count": 233721,
+        "version": "18.1.3",
+        "version_updated": "2026-12-12",
+        "released": "2019-02-12",
+        "size_mb": 216.4,
+        "min_ios": "17.0",
+        "ipad": true
+      }
+    },
+    "lastpass": {
+      "display_name": "LastPass",
+      "data_app": "LastPass",
+      "track_id": 324613447,
+      "price_display": "Free plan; Premium $35.99 in the App Store purchase list. LastPass’s own pricing page displayed no figures when read on 2026-12-31",
+      "auto": {
+        "developer": "LastPass US LP",
+        "rating": 4.37,
+        "rating_count": 57489,
+        "version": "6.65.0",
+        "version_updated": "2026-12-14",
+        "released": "2009-08-01",
+        "size_mb": 204.3,
+        "min_ios": "17.0",
         "ipad": true
       }
     }
@@ -984,6 +1089,18 @@
     "joist-vs-jobber.html": [
       "joist",
       "jobber"
+    ],
+    "nordpass-vs-proton-pass.html": [
+      "nordpass",
+      "proton-pass"
+    ],
+    "keeper-vs-lastpass.html": [
+      "keeper",
+      "lastpass"
+    ],
+    "1password-vs-bitwarden.html": [
+      "1password",
+      "bitwarden"
     ]
   }
 }
